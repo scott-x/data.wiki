@@ -33,3 +33,7 @@ users(username,password,nickname,age,sex,phone,email,createTime,updateTime,lastL
      ('王武','sssd','章',32,'男','18320987665','wang5@22k.life','2019-03-09','2019-03-09','2019-03-09',2,'暂无'),
      ('admin','admin','super admin',22,'男','18320987665','admin@22k.life','2019-03-09','2019-03-09','2019-03-09',2,'暂无');
 ```
+### quick import into the database
+```
+mysql -uroot -p < user.sql
+```
