@@ -1,7 +1,8 @@
 Welcome to the data wiki!
 
-When we develop our app, what we often use is the data, like user data is for login, blog data is for display the blog.
+> When we develop our app, what we often use is the data, like user data is for login, blog data is for displaying the blog.
 To save time, here are some quick ways to build your data.
+
 ### user.sql
 ```
 drop database if exists myTest;
@@ -27,8 +28,8 @@ create table users(
 select * from users;
 insert into 
 users(username,password,nickname,age,sex,phone,email,createTime,updateTime,lastLogin,userStatus,remark) values
-	 ('zhangsan','zasds','章',18,'男','18320987665','zhangsan@22k.life','2019-03-09','2019-03-09','2019-03-09',0,'暂无'),
-	 ('莉丝','zawwdsds','利税',90,'女','18320987665','里斯@22k.life','2019-03-09','2019-03-09','2019-03-09',1,'暂无'),
-	 ('王武','sssd','章',32,'男','18320987665','wang5@22k.life','2019-03-09','2019-03-09','2019-03-09',2,'暂无'),
-	 ('admin','admin','super admin',22,'男','18320987665','admin@22k.life','2019-03-09','2019-03-09','2019-03-09',2,'暂无');
+     ('zhangsan','zasds','章',18,'男','18320987665','zhangsan@22k.life','2019-03-09','2019-03-09','2019-03-09',0,'暂无'),
+     ('莉丝','zawwdsds','利税',90,'女','18320987665','里斯@22k.life','2019-03-09','2019-03-09','2019-03-09',1,'暂无'),
+     ('王武','sssd','章',32,'男','18320987665','wang5@22k.life','2019-03-09','2019-03-09','2019-03-09',2,'暂无'),
+     ('admin','admin','super admin',22,'男','18320987665','admin@22k.life','2019-03-09','2019-03-09','2019-03-09',2,'暂无');
 ```
