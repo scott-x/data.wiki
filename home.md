@@ -33,6 +33,27 @@ user(username,password,nickname,age,sex,phone,email,createTime,updateTime,lastLo
 	 ('王武','sssd','章',32,'男','18320987665','wang5@22k.life','2019-03-09','2019-03-09','2019-03-09',2,'暂无'),
 	 ('admin','admin','super admin',22,'男','18320987665','admin@22k.life','2019-03-09','2019-03-09','2019-03-09',2,'暂无');
 ```
+```
+mysql> desc user;
++------------+-------------+------+-----+---------+----------------+
+| Field      | Type        | Null | Key | Default | Extra          |
++------------+-------------+------+-----+---------+----------------+
+| id         | int(11)     | NO   | PRI | NULL    | auto_increment |
+| username   | varchar(50) | NO   |     | NULL    |                |
+| password   | varchar(50) | NO   |     | NULL    |                |
+| nickname   | varchar(50) | YES  |     | NULL    |                |
+| age        | int(11)     | YES  |     | NULL    |                |
+| sex        | varchar(5)  | YES  |     | NULL    |                |
+| phone      | varchar(13) | YES  |     | NULL    |                |
+| email      | varchar(20) | YES  |     | NULL    |                |
+| createTime | datetime    | YES  |     | NULL    |                |
+| updateTime | datetime    | YES  |     | NULL    |                |
+| lastLogin  | datetime    | YES  |     | NULL    |                |
+| userStatus | int(11)     | YES  |     | NULL    |                |
+| remark     | text        | YES  |     | NULL    |                |
++------------+-------------+------+-----+---------+----------------+
+13 rows in set (0.00 sec)
+```
 ### quick import into the database
 ```
 mysql -uroot -p < user.sql
