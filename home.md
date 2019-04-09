@@ -8,8 +8,8 @@ To save time, here are some quick ways to build your data.
 drop database if exists myTest;
 create database myTest DEFAULT CHARACTER SET 'UTF8';
 use myTest;
--- drop table if exists users;
-create table users(
+-- drop table if exists user;
+create table user(
   id int auto_increment key comment '用户编号',
   username varchar(50) not null comment '用户名',
   password varchar(50) not null comment '密码',
@@ -25,13 +25,13 @@ create table users(
   remark text comment '备注'
 )ENGINE=INNODB CHARSET=UTF8;
 
-select * from users;
+select * from user;
 insert into 
-users(username,password,nickname,age,sex,phone,email,createTime,updateTime,lastLogin,userStatus,remark) values
-     ('zhangsan','zasds','章',18,'男','18320987665','zhangsan@22k.life','2019-03-09','2019-03-09','2019-03-09',0,'暂无'),
-     ('莉丝','zawwdsds','利税',90,'女','18320987665','里斯@22k.life','2019-03-09','2019-03-09','2019-03-09',1,'暂无'),
-     ('王武','sssd','章',32,'男','18320987665','wang5@22k.life','2019-03-09','2019-03-09','2019-03-09',2,'暂无'),
-     ('admin','admin','super admin',22,'男','18320987665','admin@22k.life','2019-03-09','2019-03-09','2019-03-09',2,'暂无');
+user(username,password,nickname,age,sex,phone,email,createTime,updateTime,lastLogin,userStatus,remark) values
+	 ('zhangsan','zasds','章',18,'男','18320987665','zhangsan@22k.life','2019-03-09','2019-03-09','2019-03-09',0,'暂无'),
+	 ('莉丝','zawwdsds','利税',90,'女','18320987665','里斯@22k.life','2019-03-09','2019-03-09','2019-03-09',1,'暂无'),
+	 ('王武','sssd','章',32,'男','18320987665','wang5@22k.life','2019-03-09','2019-03-09','2019-03-09',2,'暂无'),
+	 ('admin','admin','super admin',22,'男','18320987665','admin@22k.life','2019-03-09','2019-03-09','2019-03-09',2,'暂无');
 ```
 ### quick import into the database
 ```
